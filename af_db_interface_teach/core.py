@@ -18,7 +18,7 @@ class AFdbInterFace(Model, VersionedExport):
 
     def excel_show(self, prefix="export", folder="."):
         """ساخت فایل اکسل در صورت تغییر داده‌ها (با نام شامل زمان)"""
-        if not self.check_update():
+        if not self.check_update:
             print("⏭️ داده‌ها تغییری نکرده‌اند. خروجی جدید ساخته نشد.")
             return None
 
